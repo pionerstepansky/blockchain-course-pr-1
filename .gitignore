@@ -14,11 +14,4 @@ docs/
 .env
 
 lib/
-out/
-
-
-
-
-git remote add origin https://github.com/pionerstepansky/blockchain-course-pr-1.git
-git remote -v
-git push -u origin main
+broadcast/*
